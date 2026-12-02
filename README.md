@@ -1,5 +1,5 @@
 # Apollo Production RAG System
-Data 790 Advanced AI Frameworks in Production | Fall 2026
+Data 790 Advanced AI Frameworks in Production | Fall 2026 
 
 Addison Orndorff
 
@@ -95,13 +95,14 @@ The project was developed across 4 milestones. Milestone 1 included the creation
 The application is deployed to Azure.
 
 ### Deployed Application:
-https://rag-aorndor.gentledesert-a6ca04dc.eastus.azurecontainerapps.io
+Application endpoint: https://rag-aorndor.gentledesert-a6ca04dc.eastus.azurecontainerapps.io  
+API Documentation: https://rag-aorndor.gentledesert-a6ca04dc.eastus.azurecontainerapps.io/docs
 
 ## Results and Documentation
 Additional project materials include:
-- MODEL_CARD.md
-- results/ - Evaluation outputs and supporting results
-- docs/ - Architecture diagrams and project documentation
+- `MODEL_CARD.md`
+- `results/` - Evaluation outputs and supporting results
+- `docs/` - Architecture diagrams and project documentation
 
 ## Limitations
 - The system is limited to information available only in its Apollo document corpus.
