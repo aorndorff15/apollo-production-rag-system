@@ -24,7 +24,7 @@ The project was developed across 4 milestones. Milestone 1 included the creation
 ### Steps of RAG Pipeline
 1. Load NASA Apollo documents
 2. Chunk documents
-   - Documents split into text chunks from create_chunks() function and RecursiveCharacterTextSplitter().
+   - Documents split into text chunks from `create_chunks()` function and `RecursiveCharacterTextSplitter()`.
    - Chunk size is 1000 characters and chunk overlap is 100 characters
 3. Create chunk embeddings
 4. Store embeddings in Chroma
