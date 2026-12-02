@@ -79,15 +79,15 @@ The project was developed across 4 milestones. Milestone 1 included the creation
 
 ### Installation
 1. Clone the repository:
-git clone https://github.com/aorndorff15/apollo-production-rag-system.git
-cd apollo-production-rag-system
+`git clone https://github.com/aorndorff15/apollo-production-rag-system.git`
+`cd apollo-production-rag-system`
 2. Create and activate a Python virtual environment:
-python3.11 -m venv .venv
-source .venv/bin/activate
+`python3.11 -m venv .venv`
+`source .venv/bin/activate`
 3. Install required dependencies:
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 4. Create a local environment file:
-cp .env.example .env
+`cp .env.example .env`
 5. Add the required UNC AI Gateway configuration and API key to your .env file.
 6. Open the project notebook in Jupyter and run the setup and pipeline cells as needed.
 
