@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.16, pytest-9.2.0, pluggy-1.7.0 -- /Users/addieorndorff/Desktop/milestone-1-production-rag-system/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/addieorndorff/Desktop/milestone-1-production-rag-system
+plugins: anyio-4.16.0
+collecting ... collected 10 items
+
+tests/test_security.py::test_normalize_text PASSED                       [ 10%]
+tests/test_security.py::test_validate_input_accepts_normal_question PASSED [ 20%]
+tests/test_security.py::test_validate_input_rejects_empty_input PASSED   [ 30%]
+tests/test_security.py::test_validate_input_rejects_long_input PASSED    [ 40%]
+tests/test_security.py::test_validate_input_blocks_prompt_injection PASSED [ 50%]
+tests/test_security.py::test_sanitize_retrieved_text_removes_injection PASSED [ 60%]
+tests/test_security.py::test_sanitize_retrieved_text_preserves_safe_text PASSED [ 70%]
+tests/test_security.py::test_filter_output_accepts_safe_answer PASSED    [ 80%]
+tests/test_security.py::test_redact_pii_removes_email PASSED             [ 90%]
+tests/test_security.py::test_redact_pii_removes_phone_number PASSED      [100%]
+
+============================== 10 passed in 0.32s ==============================

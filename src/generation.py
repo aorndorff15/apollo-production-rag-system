@@ -2,7 +2,11 @@ from langchain_openai import ChatOpenAI
 from langchain.chains import RetrievalQA
 from security import sanitize_retrieved_text, redact_pii
 from langchain_core.messages import SystemMessage, HumanMessage
+from langchain_core.caches import InMemoryCache
+from langchain_core.globals import set_llm_cache
 
+# Enable in-memory caching for repeated LLM requests
+set_llm_cache(InMemoryCache())
 
 def add_token_usage(usage_totals, response):
     """Add token usage from one LangChain response to request totals."""

@@ -1,0 +1,1081 @@
+Question ID,question,expected_answer,azure_answer,http_status,source_1,source_1_page,source_1_snippet,source_2,source_2_page,source_2_snippet,source_3,source_3_page,source_3_snippet,latency_ms,error,source_1_relevant,source_2_relevant,source_3_relevant,answer_quality,precision_at_3
+1,What was the primary objective of the Apollo 8 mission described in the mission press kit?,Demonstrate crew/space vehicle/mission support facilities performance during a manned Saturn V mission with command service module. ,,500,,,,,,,,,,,Internal Server Error,,,,,
+2,"For each hour of the mission's possible 10-day duration, how many hours of formal crew training did the crewmen of Apollo 7 do?","More than 5 hours of formal crew training, totaling 1,200 hours.",The crewmen of Apollo 7 spent more than five hours of formal crew training for each hour of the mission's possible 10-day duration.,200,A07_PressKit.pdf,75.0,"-55- 
+APOLU) 7 CREW 
+The crewnen of Apollo 7 have spent more than five hours 
+of formal crew training for each hour of the mission's possible 
+10-day duration. Almost 1,200 hours of training were in the 
+Apollo 7 crew training syllabus over and above the normal prep- 
+arations for the mission -- tec",A08_PressKit.pdf,97.0,"-74- 
+APOLLO 8 CREW 
+Crew Trainiw 
+The crewmen of Apollo 8 have spent more than seven 
+hours of formal crew training for each hour of the lunar- 
+orbit mission's six-day duration. Almost I, 100 hours 
+of training were in the ApolXo 8 crew training syllabus 
+over and above the normal preparations for",A11_PressKit.pdf,139.0,"-136- 
+Training 
+The crewmen of Apollo 11 have spent more than five hours 
+of formal crew training for each hour of the lunar-orbit 
+mission's eight-day duration. 
+were in the Apollo 11 crew training syllabus over and above 
+the normal preparations for the mission--technical briefings 
+and reviews, ",5668.0,,1.0,1.0,1.0,4.0,1.0
+3,What is the purpose of the event in Apollo 9 to do insertion?,Insertion into 103 nm circular Earch parking orbit.,The retrieved documents were not sufficiently relevant to answer this question.,200,A09_PressKit.pdf,28.0,"< 
+-18- 
+MISSION TRAJECTORY AND MANEWER DESCRIPTION 
+(Note: 
+aminal mission and is subject to change prior 
+mission or in real time during the mission to meet 
+changing conditions.) 
+Inf'ormation presented herein is based upon 
+Launch 
+Apollo 9 is scheduled to be launched at 11 a.m. EST from 
+NASA K",A11_PressKit.pdf,25.0,"APOLLO 11 MISSION EVENTS 
+Event 
+Lunar orbit insertion No. 1 
+Lunar orbit insertion 
+No. 2 
+CSM-LM undocking, 
+separation 
+(SM RCS) 
+i 
+5 Descent orbit insertion 
+(DPS) 
+I 
+LM powered descent ini- 
+tiation (DPS) 
+LM touchdown on lunar 
+surf ace 
+Depressurization for 
+lunar surface EVA 
+Repressurize ",A11_PressKit.pdf,8.0,"< 
+e e 0 
+APOLLO 11 - Launch And Translunar Injection 
+3 
+(D 
+I 
+Astronaut Insertion s Check Of Systems 
+I 
+Saturn Staging Translunar Injection",1275.0,,0.0,0.0,0.0,1.0,0.0
+4,"Based on the Apollo 10 mission, what do transporters do?",The six million pound transporters move mobile launchers into the VAB and mobile launchers with assembled Apollo space vehicles to the launch pad.,"Based on the Apollo 10 mission documents, transporters are six-million-pound tracked vehicles used to move mobile launchers with assembled Apollo space vehicles into the Vehicle Assembly Building (VAB) and from the VAB to the launch pad. They also transfer the mobile service structure to and from the launch pads. Two transporters are in use at Complex 39. The transporter is 131 feet long, 114 feet wide, and moves on four double-tracked crawlers. It is powered by diesel engines and generators, with a maximum speed of about one mile per hour when loaded.",200,A10_PressKit.pdf,127.0,"After the engines ignite, the am8 hold Apollo 10 for about 
+six seconda until the engines build up to 95 percent thrust and 
+other monitored systems indicate they are functioning properly. 
+The arms release on receipt of a launch camit s&nal at the zero 
+mark in the euunt. ~ut the vehicle is prevent",A08_PressKit.pdf,80.0,"The Transporter 
+The six-million-pound tmnsporters, the largest tracked 
+vehicles known, move mobfle launchers into the VnE3 and mobile 
+launchers with assembled Apollo space vehicles to the launch 
+pad. They also are used to transfer the mobile service structure 
+to and from the launch pads. Two tr",A11_PressKit.pdf,168.0,"Transporter 
+The six-million-pound transporters move mobile launchers 
+into the VAB and mobile launchers with assembled Apollo space 
+vehicles to the launch p8d. They 0180 are used to transfer the 
+mobile service structure to and from the launch p8ds. Two 
+transporters are in use at Complex 39. 
+veh",3381.0,,1.0,1.0,1.0,5.0,1.0
+5,The lunar module cabin atmosphere for Apollo 11 will be circulated through what?,Through the environmental control system suit circuit lithium hydroxide canister to filter particles from the atmosphere.,The lunar module cabin atmosphere for Apollo 11 will be circulated through the environmental control system suit circuit lithium hydroxide (LiOH) canister to filter particles from the atmosphere.,200,A13_PressKit.pdf,128.0,"4 ” .- 
+-127- 
+The lunar module cabin atmosphere will be circulated 
+through the environmental control system suit circuit lithium 
+hydroxide (LiOH) canister to filter particles from the atmosphere. 
+A minimum of five hours weightless operation and filtering will 
+essentially eliminate the original ",A11_PressKit.pdf,186.0,"pressurized seal has been made. During this period, the LM, space 
+suits, and lunar surface equipment will be vacuumed. To accomplish 
+this, one additional lunar orbit has been added to the mission. 
+The lunar module cabin atmosphere will be circulated through 
+the environmental control system suit ",A13_PressKit.pdf,128.0,"Earth ls atmosphere. 
+phase, the command module atmosphere will be sontinually 
+filtered through the environmental control system lithium 
+hydroxide canister. 
+dust particles. 
+none of the original contaminates will remain. 
+During subsequent lunar orbital flight and the transearth 
+This will remove",2767.0,,1.0,1.0,1.0,5.0,1.0
+6,What did the lunar description entail on the Apollo 11 mission?,The terrain was mountainous and crater-pitted. The surface is covered with a layer of fine-grained material resembling silt or sand.,The retrieved documents were not sufficiently relevant to answer this question.,200,Apollo 10 mission overview.pdf,1.0,"Mission  Objective  The  Apollo  10  mission  encompassed  all  aspects  of  an  actual  crewed  lunar  landing,  
+except
+ 
+the
+ 
+landing.
+ 
+It
+ 
+was
+ 
+the
+ 
+first
+ 
+flight
+ 
+of
+ 
+a
+ 
+complete,
+ 
+crewed
+ 
+Apollo
+ 
+spacecraft
+ 
+to
+ 
+operate
+ 
+around
+ 
+the
+ 
+Moon.
+ 
+Objectives
+ 
+included
+ 
+a
+ 
+schedul",A12_PressKit.pdf,29.0,"-24-· 
+*Inspecting the LM exterior �or effects of landing 
+impact and lunar surface erosion from descent engine plume. 
+*Gathering about 30 to 60 pounds of representative lunar 
+surface material� including a core sample� individual rock 
+samples and fine-grained fragments. The crew will photograph 
+",Apollo 12 Mission Overview.pdf,1.0,"Mission  Objective  The  primary  mission  objectives  of  the  second  crewed  lunar  landing  included  an  
+extensive
+ 
+series
+ 
+of
+ 
+lunar
+ 
+exploration
+ 
+tasks
+ 
+by
+ 
+the
+ 
+lunar
+ 
+module,
+ 
+or
+ 
+LM,
+ 
+crew,
+ 
+as
+ 
+well
+ 
+as
+ 
+the
+ 
+deployment
+ 
+of
+ 
+the
+ 
+Apollo
+ 
+Lunar
+ 
+Surface
+ 
+Experiments",1706.0,,0.0,0.0,0.0,1.0,0.0
+7,What is an item on the menu for the Apollo 12 astronauts on day 1?,"Tuna salad, beef and gravy, jellied candy, grape punch.",The retrieved documents were not sufficiently relevant to answer this question.,200,apollo_7_ov.pdf,103.0,"Day 1 102
+00 10 36 32 CDR Roger, readback: 009-3B, plus 254, plus
+1367, 013 plus 29 plus 36, 5150; 010-AC,
+minus 054, minus 0162, 014 plus 19 plus 12,
+4314; Oil-AC, plus 060, minus 0220, 015 54 48,
+4131; O12-AC, plus 134, minus 0330, 017 28 48,
+4098; 013-2A, plus 262, minus 0282, 019 08 06,
+4258; 01",apollo_9_ov1.pdf,116.0,"Day 1 115
+O 00 07 17 07 LMP Oh, Dave's got to change that filter.
+00 07 17 l0 CMP Yes, I will; Just hang on, gang.
+00 07 17 12 LMP Yes, no, I'm not rushing you. I Just want to- I
+Just don't want to forget it.
+00 07 17 15 CMP Yes.
+00 07 17 16 CDR Let me have that water gun. Man, I need some -
+somethi",apollo_7_ov.pdf,101.0,"Day 1 100
+00 08 44 16 CMP Well, hell. We've got most of it in anyway.
+00 08 44 53 CDR Boy ... better get the top of it ...
+00 08 45 10 LMP Do you want to?
+00 08 45 14 CDR ... you're _elcome to it.
+00 08 45 39 LMP ,.. (laughter).
+00 08 45 40 CMP You have already got the other side.
+00 08 45 45 CMP No",1534.0,,0.0,0.0,0.0,1.0,0.0
+8,Where is the final phase of the back contamination program to be completed in the Apollo 12 mission?,In the MSC Lunar Receiving Laboratory,The final phase of the back contamination program in the Apollo 12 mission is to be completed in the Lunar Receiving Laboratory. This phase encompasses quarantine operations and preliminary sample analysis.,200,A11_PressKit.pdf,184.0,"of-the-art, and the overall effort have resulted in a laboratory 
+with capabilities which have never previously existed. The scheme 
+of isolation of the Apollo crewmen and lunar samples, and the 
+exhaustive test programs to be conducted are extensive in scope 
+and complexity. 
+The Apollo Back Contam",A13_PressKit.pdf,127.0,"... . 4 F- 
+-126- 
+CONTAMINATION CONTROL PROGRAM 
+In 1966 an Interagency Committee on Back contamination 
+(ICBC) was established to assist NASA in developing a pro- 
+gram to prevent contamination of the Earth from lunar mat- 
+erials following manned lunar exploration and to review and 
+approve plans",A13_PressKit.pdf,127.0,"Manned Spacecraft Center. The third phase encompasses 
+quarantine operations and preliminapy sample analysis in the 
+Lunar Receiving Laboratory. 
+A primary step in preventing back contamination is 
+caref'ul attention to spacecraft cleanliness following lunar 
+surface operations. This includes use of",3385.0,,0.0,1.0,1.0,5.0,0.6666666666666666
+9,What happens at outboard engine cutoff during the Apollo 13 mission?,The second stage will separate and plunge into the Atlantic downrange from the Kennedy Space Center.,The retrieved documents were not sufficiently relevant to answer this question.,200,A18.txt,,"Apollo 13 Mission Notes
+
+Apollo 13 launched on April 11, 1970, with astronauts James Lovell, John Swigert, and Fred Haise. An oxygen tank explosion damaged the spacecraft during its journey to the Moon, forcing NASA to abandon the planned lunar landing. The crew used the lunar module as a lifeboat w",apollo_12_ov1.pdf,160.0,"Page 158 Day 4
+03 17 59 41 CMP No. Get up this way in order to - -
+03 17 59 43 CDR Huh?
+03 17 59 44 LMP Flashlight goes in my suit.
+03 17 59 46 CDR Oh, his flashlight goes in his suit.
+03 17 59 50 CMP Houston, Apollo 12 here.
+03 17 59 59 CMP Okay. You want it back? Here.
+TIME SKIP
+03 18 29 47 CDR An",apollo_9_ov1.pdf,181.0,"18o Day 2
+01 O1 22 21 CMP Okay, DELTA-V THRUST, OFF.
+O1 O1 22 23 CDR Okay.
+O1 01 22 24 CMP Okay, GIMBALMOTORS, Rusty?
+ O1 O1 22 26 IMP Okay.
+O1 O1 22 27 CMP PITCH 1.
+i
+O1 O1 22 28 IMP Yes, verify .....
+P O1 O1 36 20 CC Roger; stand by. We haven't got that out of FIDO
+yet.
+O1 O1 36 27 CDR Okay, go ah",1488.0,,1.0,0.0,0.0,1.0,0.3333333333333333
+10,What television cameras will be on the Apollo 14 mission?,Two color and one black and white television camera. ,The retrieved documents were not sufficiently relevant to answer this question.,200,A15_PressKit.pdf,102.0,"-99- 
+TELEVISION AND 
+GROUND CONTROLLED TELEVISION ASSEMBLY 
+Two different color television cameras will be used during 
+the Apollo 15 mission. One, manufactured by Westinghouse, 
+will be used in the command module. It will be fitted with 
+a two-inch black and white monitor to aid the crew in focus ",A13_PressKit.pdf,47.0,"-46- 
+APOLLO 13 ONBOARD TELEVISION 
+Apollo 13 w:ll carry two color and one black-and-white 
+television cameras. One color camera will be used for 
+command module cabin interiors and out-the-window Earth/ 
+Moon telecast:;, and the other color camera will be stowed 
+in the 3J1 clescenl; stage from whe",A12_PressKit.pdf,35.0,"-28 -
+APOLLO 12 ONBOARD TELEVISION 
+Two col or tele vi s ion cameras are planne d to be ca rri ed 
+aboa rd Apollo 12 - - one in the command module and one in the 
+lun ar modu le de sc ent st age to tr ansmi t a real -t ime pi ct ure of 
+the tw o per io ds of lunar su rface extr avehi cular activ it ",1324.0,,1.0,1.0,1.0,1.0,1.0
+11,When is Apollo 15 planning to splashdown in their recovery?,On August 7 at 4:46pm EDT,The retrieved documents were not sufficiently relevant to answer this question.,200,apollo_15_ov1.pdf,417.0,"12 07 10 30 CDR Okay.
+12 07 10 31 CMP Two, off.
+12 07 10 32 LMP CABIN PRESSURE RELIEF VALVE to DUMP.
+12 07 l0 34 CMP All right, coming to DUMP.
+12 07 l0 36 LMP FLOODs to POSTLANDING.
+12 07 l0 43 CMP Coming up on 2000.
+12 07 l0 45 CDR How many chutes we got, Al?
+12 07 l0 46 CMP We got two.
+12 07 10 4",A18.txt,,"Apollo 13 Mission Notes
+
+Apollo 13 launched on April 11, 1970, with astronauts James Lovell, John Swigert, and Fred Haise. An oxygen tank explosion damaged the spacecraft during its journey to the Moon, forcing NASA to abandon the planned lunar landing. The crew used the lunar module as a lifeboat w",apollo_15_ov1.pdf,415.0,"could not tell what it was, though.
+12 07 09 31 LMP Strut locks, four, unlocked.
+12 07 09 33 R Apollo 15, Apollo 15, this is Recovery. Over.
+12 07 09 38 CDR Recovery, Apollo 15. Everybody's in good shape,
+and we're looking at about 3500 feet.
+12 07 09 43 R This is Recovery. I have a visual of 165 - ",1483.0,,1.0,0.0,1.0,1.0,0.6666666666666666
+12,What does the crew station consist of onboard the Apollo 16 spacecraft?,"It consists of the control and display console, seats, seat belts, an armrest, footrests, and more.",The retrieved documents were not sufficiently relevant to answer this question.,200,A16_PressKit.pdf,44.0,"- 41 - 
+Engineering and operational tasks the Apollo 16 crew 
+will carry out include further evaluation of the lunar 
+roving vehicle and Skylab crew equipment, and use of the 
+SIM bay subsatellite as a navigation tracking aid. Other 
+medical experiments tnclude biostack, ALFMED, and the passive 
+bon",Apollo 16 mission overview.pdf,0.0,"Apollo  16:  Mission  Details  
+ 
+NASA  
+Jul  08,  2009  Article  
+Contents    Mission  Objective  
+  Mission  Highlights  
+  Crew  
+  Backup  Crew  
+  Payload  
+  Prelaunch  Milestones  
+  Launch  
+  Orbit  
+  Landing",A16_PressKit.pdf,8.0,"-5- 
+Communications call signs to be used during Apollo 16 
+are ""Casper"" for the command module and ""Orion"" for the 
+lunar module. The United States flag will be erected on the 
+lunar surface in the vicinity of the lunar module, and a 
+stainless steel plaque engraved with the landing date and 
+crew ",1627.0,,1.0,0.0,0.0,1.0,0.3333333333333333
+13,What are the experiments for the ASLEP array on Apollo 16?,"Heat flow, lunar surface magnetometer, passive seismic and active seismic.","The ALSEP array on Apollo 16 carried four experiments:
+
+1. Heat Flow Experiment
+2. Lunar Surface Magnetometer
+3. Passive Seismic Experiment (PSE)
+4. Active Seismic Experiment
+
+Additional details on the Passive Seismic Experiment (PSE) include that it measures seismic activity on the Moon and relays information about the lunar crust and interior to Earth. It reports data on man-made impacts (such as the LM ascent stage), natural meteorite impacts, and moonquakes.
+
+No further details on the other three experiments are provided in the retrieved documents.",200,A16_PressKit.pdf,51.0,"- 48 - 
+Lunar Surface Science 
+The ALSEP array carried on Apollo 16 has four experiments: 
+heat flow, lunar surface magnetometer, passive seismic and 
+active seismic. 
+Six additional experiments will be conducted on the 
+Descartes landing area: far ultraviolet camera/spectroscope, 
+portable magnetom",A14_PressKit.pdf,28.0,"the planet and its Satellite. 
+They are: Passive Seismic Experiment (FSE), A.ct!.ve Seismic 
+Experiment (ASE), Suprathermal Ion Detector (SIDE), Cold Cathode 
+Ion Gauge (CCIG),and Charged Particle Lunar Environmental 
+Experiment (CPLEE). Additionally, one independent experiment 
+will be deployed in ",A17_PressKit.pdf,17.0,"-14- 
+APOLLO 17 MISSION OBJECTIVES 
+The final mission in the Apollo lunar exploration pro- 
+gram will gather information on yet another type of geological 
+formation and add to the network of automatic scientific 
+stations. 
+nation of mountainous highlands and valley lowlands from 
+which to sample s",3475.0,,1.0,1.0,0.0,5.0,0.6666666666666666
+14,"What is the final mission in the Apollo lunar exploration, highlighted in Apollo 17?",The final mission will gather information on another type of geological formation. The objectives are that it will explore and sample the materials and surface features at Taurus-Littrow.,"The final mission in the Apollo lunar exploration program, highlighted in Apollo 17, was the sixth and last manned lunar landing mission. Apollo 17 launched on December 6, 1972, and landed in the Taurus-Littrow highlands and valley area. This mission was the last in a series of three J-type missions, characterized by extended hardware capability, larger scientific payload capacity, and the use of the battery-powered Lunar Roving Vehicle (LRV). The mission objectives included geological surveying and sampling of materials and surface features, deploying scientific stations, and conducting three seven-hour EVAs (extravehicular activities) by astronauts Cernan and Schmitt. Apollo 17 marked the conclusion of the Apollo lunar exploration missions.",200,A17_PressKit.pdf,4.0,"NATIONAL AERONAUTICS AND 
+SPACE ADMINISTRATION 
+Washington, D. C. 20546 
+PHONE: 202/755-8370 
+FOR RELEASE: Sunday, 
+David Garrett November 26, 1972 
+(Phone: 202/755-3114) 
+RELEASE NO: 72-220 
+APOLLO 17 LAUNCH DECEMBER 6 
+The night launch of Apollo 17 on December 6 will be 
+visible to people on a lar",A17_PressKit.pdf,17.0,"flown before in addition to high-resolution and mapping 
+cameras for photographing and measuring properties of the 
+lunar surface and the environment around the Moon. 
+The Taurus-Littrow landing site offers a combi- 
+The three basic objectives of Apollo 17 are to explore 
+The scientific instrument m",Apollo 17 mission overview.pdf,1.0,"Mission  Objective  The  lunar  landing  site  was  the  Taurus-Littrow  highlands  and  valley  area.  This  site  was  
+picked
+ 
+for
+ 
+Apollo
+ 
+17
+ 
+as
+ 
+a
+ 
+location
+ 
+where
+ 
+rocks
+ 
+both
+ 
+older
+ 
+and
+ 
+younger
+ 
+than
+ 
+those
+ 
+previously
+ 
+returned
+ 
+from
+ 
+other
+ 
+Apollo
+ 
+missions,
+ 
+as
+ 
+we",4120.0,,1.0,1.0,1.0,5.0,1.0
+15,What is a feature of a hammer as described in the Apollo 17 press kit?,"To chip or break large rocks, used as a pick, and as a hammer to drive drive tubes or other pieces of lunar equipment.","A feature of the hammer described in the Apollo 17 press kit is that its head is made of impact-resistant tool steel and has multiple striking surfaces: a small hammer face on one end, a broad flat blade on the other, and large hammering flats on the sides. The handle is made of aluminum, partly coated with silicone rubber, is 36 cm (14 inches) long, and its lower end fits an extension handle when the tool is used as a hoe.",200,A17_PressKit.pdf,87.0,"hammer to chip or break large rocks, as a pick, and as a 
+hammer to drive the drive tubes or other pieces of lunar 
+equipment. The head is made of impact resistant tool steel, 
+has a small hammer face on one end, a broad flat blade on the 
+other, and large hammering flats on the sides, The handle, 
+",A16_PressKit.pdf,82.0,"haper to drive the drive tubes or other pieces of lunar 
+equipment. 
+has a small hammer face on one end, a broad flat blade on the 
+other, and large hammering flats on the sides. The handle, 
+made of aluminum, is 36 cm (14 inches) long; its lower 
+end fits the extension handle when the tool is used ",A14_PressKit.pdf,49.0,"-4a- 
+APOLLO LUNAR HAND TOOLS 
+Special Environmental Container - The special environ- 
+mental sample is collected in a carefully selected area and 
+sealed in a special container which will retain a high 
+vacuum. The container is opened in the Lunar Receiving 
+Laboratory where it will provide scienti",3505.0,,1.0,1.0,1.0,4.0,1.0
+16,"Where did Kennedy deliver his ""We Choose to Go to the Moon"" speech?","In front of Rice University crowd in Texas on September 12, 1962.","Kennedy delivered his ""We Choose to Go to the Moon"" speech at Rice University in Texas.",200,Reflection_WeChoosetoGototheMoon.html,,"With the decision made, Kennedy now had to rally the support of the American public – after all, this was the most expensive civilian technological program in U.S. history. On September 12, 1962, he delivered his famous “We Choose to Go to the Moon” speech in front of a crowd of 40,000 at Rice Unive",Apollo11_TheMoonLanding_Smithsonian.html,,"1962
+      
+
+
+
+""We Choose to Go to the Moon""
+
+
+
+
+
+
+The Soviet Union launched the first human, Yuri Gagarin, into space on April 12, 1961. Within days of the Soviet achievement, President John F. Kennedy asked Vice President Lyndon Johnson to identify a “space program which promises dramatic results ",Reflection_WeChoosetoGototheMoon.html,,"And at the end of the speech, Kennedy returned to one of the questions he posed earlier with a short anecdote to inspire the crowd and frame the quest for the Moon as an imperative: “Many years ago the great British explorer George Mallory, who was to die on Mount Everest, was asked why did he want ",2426.0,,1.0,1.0,1.0,5.0,1.0
+17,Why did Apollo 11 choose the Sea of Tranquility?,Because it was a smooth and level area.,Apollo 11 chose the Sea of Tranquility (Mare Tranquilitatis) as the landing site because it is a relatively smooth and level area. This smoothness was important to make the initial landing attempt easier and to avoid having to dodge mountains. The site was selected to provide a safer and more manageable terrain for the first lunar landing.,200,Apollo11_TheMoonLanding_Smithsonian.html,,"From Liftoff to Splashdown
+
+Full Apollo 11 Timeline
+
+
+
+Read More 
+
+
+
+
+
+
+Apollo 11 Landing SiteThe Sea of Tranquility | Mare Tranquillitatis00.67408° N latitude, 23.47297° E longitude
+
+
+
+
+
+
+
+
+
+
+For the first lunar landing, the Sea of Tranquility (Mare Tranquilitatis) was the site chosen because it is",apollo_8_ov.pdf,196.0,"... . ...... _ ........ .
+.-CONFIDENTIA!.f
+ 03 14 05 39 LMP Well, they can - Frank. is at the other one.
+03 14 05 42 CDR I hope all of you back on earth can see what we mean
+when we say it's a rather foreboding horizon. A rather - -
+03 14 05 49 LMP Stark, maybe.
+I 03140550 CDR Starkg_ndunappetizings",apollo_15_ov1.pdf,381.0,"Page 378 Day 12
+beginning of the Moon, will tell us an awful lot.
+And we'll leave it up to the experts to analyze it,
+when we get back, to determine its origin.
+ll 06 26 48 CC Question number 3. Apollo 15 is already being
+described as one of the great events in the history
+of science. Aside from the",2522.0,,1.0,0.0,0.0,5.0,0.3333333333333333
+18,Who was the first female engineer in the Mission Control?,Poppy Northcutt,The first female engineer in Mission Control was Poppy.,200,PoppyNorthcutt_CalculatingTrajectories.html,,"When NASA accelerated the schedule for Apollo 8, the first mission to orbit the Moon, it meant that development of a critical part of that mission, the return-to-Earth software, would need to be accelerated as well. Before launch, the software needed to undergo testing and the flight controllers nee",PoppyNorthcutt_CalculatingTrajectories.html,,"And at the same time, Poppy was dealing with the reaction of those around her that there was a woman in Mission Control. During simulations for Apollo 8, she kept hearing other flight engineers talk about a particular channel, asking others if they had seen what was on it. ""So I pulled it up, and it",PoppyNorthcutt_CalculatingTrajectories.html,,"Being the only woman in mission control also meant that Poppy was thrust into the spotlight. She was interviewed for TV and print and encountered a lot of sexism: ""People have asked about the sexism that was at NASA in general in terms of work, and there certainly was sexism in that place, but the s",2155.0,,1.0,1.0,1.0,4.0,1.0
+19,How did the objectives of Apollo 9 and Apollo 10 differ as NASA prepared for a crewed lunar landing?,"Apollo 9 was an earth orbital engineering test of the first crewed lunar module, while Apollo 10 encompassed all aspects of an actual crewered landing except the landing. ","The objectives of Apollo 9 and Apollo 10 differed primarily in their mission focus and location as NASA prepared for a crewed lunar landing:
+
+- Apollo 9's primary objective was an Earth-orbital engineering test of the first crewed lunar module (LM). It involved an overall checkout of the launch vehicle and spacecraft systems, crew, and procedures. The mission performed integrated flight tasks with the command module (CM), service module (SM), and LM in various docked and independent configurations. The LM was tested as a self-sufficient spacecraft and performed active rendezvous and docking maneuvers simulating those planned for Apollo 10's lunar orbit mission.
+
+- Apollo 10's mission encompassed all aspects of an actual crewed lunar landing except the landing itself. It was the first flight of a complete, crewed Apollo spacecraft to operate around the Moon. Objectives included an eight-hour lunar orbit of the separated LM, descent to about nine miles off the Moon's surface, and ascent for rendezvous and docking with the command and service module (CSM) in lunar orbit. Apollo 10 aimed to provide operational experience for the crew, space vehicle, and mission support facilities during a simulated lunar landing mission, including gathering data on lunar gravitational effects, LM systems operations at lunar distances, and overall mission operational experience.
+
+In summary, Apollo 9 focused on testing the lunar module and spacecraft systems in Earth orbit, while Apollo 10 was a full lunar orbit mission rehearsing all aspects of a lunar landing except the actual touchdown.",200,Apollo 10 mission overview.pdf,1.0,"Mission  Objective  The  Apollo  10  mission  encompassed  all  aspects  of  an  actual  crewed  lunar  landing,  
+except
+ 
+the
+ 
+landing.
+ 
+It
+ 
+was
+ 
+the
+ 
+first
+ 
+flight
+ 
+of
+ 
+a
+ 
+complete,
+ 
+crewed
+ 
+Apollo
+ 
+spacecraft
+ 
+to
+ 
+operate
+ 
+around
+ 
+the
+ 
+Moon.
+ 
+Objectives
+ 
+included
+ 
+a
+ 
+schedul",A10_PressKit.pdf,4.0,"I I 
+-2 - 
+All aspects of Apollo 10 will duplicate conditions of 
+the lunar landing mission as closely as possible--Sun angles 
+at Apollo Site 2, the out-and-back fllght path to the Moon, 
+and the time line of mission events. Apollo 10 differs from 
+Apollo II in that no landing will be made on the M",Apollo 9 mission overview.pdf,1.0,"The  primary  objective  of  Apollo  9  was  an  Earth-orbital  engineering  test  of  the  first  
+crewed
+ 
+lunar
+ 
+module,
+ 
+or
+ 
+LM.
+ 
+Other
+ 
+prime
+ 
+objectives
+ 
+included
+ 
+an
+ 
+overall
+ 
+checkout
+ 
+of
+ 
+launch
+ 
+vehicle
+ 
+and
+ 
+spacecraft
+ 
+systems,
+ 
+the
+ 
+crew,
+ 
+and
+ 
+procedures.
+ 
+This
+ 
+w",5280.0,,1.0,1.0,1.0,5.0,1.0
+20,How did Apollo 11 and Apollo 12 differ in their lunar landing and surface exploration objectives?,"In Apollo 11, they did early scientific experiments, collected lunar samples, and traveled 300 feet from their ship. In Apollo 12, they did experiments and more samples, surveyed craters, and traveled 1,300 feet from their ship. 12 did more extensive exploration.","The retrieved documents provide information about Apollo 12's lunar landing and surface exploration objectives but do not detail Apollo 11's objectives for direct comparison.
+
+Apollo 12's primary mission objectives included:
+- An extensive series of lunar exploration tasks by the lunar module crew.
+- Deployment of the Apollo Lunar Surface Experiments Package (ALSEP) to gather seismic, scientific, and engineering data over a long period.
+- Selenological inspection, surveys, and samplings in landing areas.
+- Development of techniques for precision-landing capabilities.
+- Further evaluations of human capability to work in the lunar environment for a prolonged period.
+- Deployment and retrieval of other scientific experiments.
+- Photography of candidate exploration sites for future missions.
+
+Regarding Apollo 11, the documents mention that Apollo 10's mission profile was similar to Apollo 11's lunar landing profile but do not provide specific details about Apollo 11's surface exploration objectives.
+
+Therefore, based on the retrieved documents, Apollo 12 had more extensive and varied surface exploration objectives, including precision landing, longer duration work on the lunar surface, and deployment of scientific experiments like ALSEP, whereas specific objectives for Apollo 11's lunar landing and surface exploration are not detailed here.
+
+If you need a detailed comparison including Apollo 11's objectives, the information is not available in the retrieved documents.",200,Apollo 12 Mission Overview.pdf,1.0,"Mission  Objective  The  primary  mission  objectives  of  the  second  crewed  lunar  landing  included  an  
+extensive
+ 
+series
+ 
+of
+ 
+lunar
+ 
+exploration
+ 
+tasks
+ 
+by
+ 
+the
+ 
+lunar
+ 
+module,
+ 
+or
+ 
+LM,
+ 
+crew,
+ 
+as
+ 
+well
+ 
+as
+ 
+the
+ 
+deployment
+ 
+of
+ 
+the
+ 
+Apollo
+ 
+Lunar
+ 
+Surface
+ 
+Experiments",Apollo 15 mission overview.pdf,1.0,"Mission  Objective  Apollo  15  was  the  first  of  the  Apollo  “J”  missions  capable  of  a  longer  stay  time  on  the  
+moon
+ 
+and
+ 
+greater
+ 
+surface
+ 
+mobility.
+ 
+There
+ 
+were
+ 
+four
+ 
+primary
+ 
+objectives
+ 
+falling
+ 
+in
+ 
+the
+ 
+general
+ 
+categories
+ 
+of
+ 
+lunar
+ 
+surface
+ 
+science,
+ 
+lunar",A10_PressKit.pdf,17.0,"MISSION OBJECTIVES 
+Although Apollo LO will pass no closer than eight 
+nautical miles from the lunar surfaee, all other aspects 
+of the mission will be similar to the first lunar landlng 
+mission, Apollo 11, now scheduled for July, 
+The trajectory, tlme line and maneuvers follow the 
+3unar landing p",5418.0,,1.0,0.0,1.0,5.0,0.6666666666666666
+21,How many more days was the duration of orbit for Apollo 17 compared to Apollo 11?,Apollo 17 was 4 days longer.,"The retrieved documents state that Apollo 17 spent an additional two days in lunar orbit after the landing crew returned from the surface. However, there is no information provided about the duration of lunar orbit for Apollo 11 in the retrieved documents. 
+
+Therefore, the exact difference in the duration of orbit between Apollo 17 and Apollo 11 is not available in the retrieved documents.",200,A17_PressKit.pdf,17.0,"Cernan and Schmitt will conduct three seven-hour EVAs. 
+Apollo 17 will spend an additional two days in lunar 
+orbit after the landing crew has returned from the surface. 
+The period will be spent in conducting orbital science ex- 
+periments and expanding the fund of high-resolution photo- 
+graphy of",A17_PressKit.pdf,167.0,"-114- 
+Mission Operations: Prelaunch tests, liftoff, and 
+Earth orbital flight of the Apollo 17 are supported by the 
+Apollo subnet station at Merritt Island, Fla., 6.4 km 
+(3.5 nm) from the launch pad. 
+During the critical period of launch and insertion of 
+the Apollo 17 into Earth orbit, the USNS ",Apollo 17 mission overview.pdf,0.0,"Apollo  17:  Mission  Details  
+ 
+NASA  
+Apr  07,  2011  Article  
+Contents    Mission  Objective  
+  Mission  Highlights  
+  Crew  
+  Backup  Crew  
+  Payload  
+  Prelaunch  Milestones  
+  Launch  
+  Orbit  
+  Landing",3596.0,,1.0,1.0,1.0,2.0,1.0
+22,"The Apollo 7 landing was located how many miles south-southwest of Bermuda, and who was the backup crew for the mission?","200 nautical miles, and Thomas Stafford, Eugene Cernan, and John Young.",The retrieved documents were not sufficiently relevant to answer this question.,200,A19.txt,,"Apollo 7 Mission Notes
+
+Apollo 7 launched on October 11, 1968, with astronauts Walter Schirra, Donn Eisele, and Walter Cunningham. It was the first crewed mission of the Apollo program and the first crewed flight of the Apollo command and service module. The mission lasted approximately eleven days ",Apollo11_TheMoonLanding_Smithsonian.html,,"What Next?
+
+
+
+
+Apollo 11 was one of 15 Apollo missions that took place in the late 1960s and early 1970s. Learn more about the missions that paved the way for the Moon landing, and the missions where Americans returned to the Moon after. 
+
+Learn More About the Apollo Missions
+
+
+
+
+
+
+
+
+
+
+
+
+The People
+",apollo_7_ov.pdf,259.0,"Day 7 258
+06 2B 34 40 CDR Notice the yaw is decreasing because we're
+flying across the narrow band now.
+06 2B 41 29 CC Apollo 7, Houston through Guam.
+06 23 41 BB _ Roger, Jack. Incidentally, I'm manually bal-
+ancing my hydrogen tanks now, and I'd appreci-
+ate it if you'd try to keep an eye on those",1734.0,,1.0,0.0,0.0,1.0,0.3333333333333333
+23,What are the favorite foods of the astronauts on Apollo 15?,,The retrieved documents were not sufficiently relevant to answer this question.,200,Apollo 15 mission overview.pdf,0.0,"Apollo  15:  Mission  Details  
+ 
+NASA  
+Jul  08,  2009  Article  
+Contents    Mission  Objective  
+  Mission  Highlights  
+  Crew  
+  Backup  Crew  
+  Payload  
+  Prelaunch  Milestones  
+  Launch  
+  Orbit  
+  Landing",Apollo 15 mission overview.pdf,4.0,"p.m.  EDT  Aug.  7,  Apollo  15  splashed  down  in  the  Pacific  Ocean,  about  335  miles  north  
+of
+ 
+Honolulu,
+ 
+ending
+ 
+a
+ 
+flight
+ 
+of
+ 
+12
+ 
+days,
+ 
+seven
+ 
+hours.
+ 
+The
+ 
+crew
+ 
+was
+ 
+picked
+ 
+up
+ 
+by
+ 
+helicopters
+ 
+from
+ 
+the
+ 
+prime
+ 
+recovery
+ 
+ship,
+ 
+the
+ 
+USS
+ 
+Okinawa,
+ 
+6.32
+ 
+mi",Apollo11_TheMoonLanding_Smithsonian.html,,"What Next?
+
+
+
+
+Apollo 11 was one of 15 Apollo missions that took place in the late 1960s and early 1970s. Learn more about the missions that paved the way for the Moon landing, and the missions where Americans returned to the Moon after. 
+
+Learn More About the Apollo Missions
+
+
+
+
+
+
+
+
+
+
+
+
+The People
+",1646.0,,1.0,1.0,0.0,1.0,0.6666666666666666
+24,When is the next crewed mission to the moon?,,The retrieved documents were not sufficiently relevant to answer this question.,200,A08_PressKit.pdf,1.0,"NATIONAL AERONAUTKS AND SPACE ADMlNlSTRAflON WO 2-4155 
+NEWS WASHINGTON,D .C. 20546 TELS* WO 3-6925 
+FOR RELEASE: SUNDAY 
+December 15, 1968 
+FEI;EASE NO: 68-208 
+FIFET MANNED LUNAR OREKIT MISSION 
+The United States has scheduled its first mission 
+designed to orbit men around the Moon for launch Dec",A08_PressKit.pdf,2.0,"-2- 
+Apollo 8 la an open-ended mission wlth the objective 
+of proving the capability Of the Apollo command and service 
+modules and the crew to operate at lunar distances. A lunar 
+module will not be carried on Apollo 8 but Lunar Tee$ 
+Article (LTA-33) which is equivalent In weight to a lunar 
+modul",A09_PressKit.pdf,27.0,"c 
+-17- 
+APOLLC 9 MISSION OWECTNES 
+The Apollo 8 lunar orbit mission in December fully 
+demonstrated that the Apollo command and service modules are 
+capable of operating at lunar distances. But a missing link 
+in flying an Apollo spacecraft to the Moon for a lunar land- 
+ing is a manned flight in t",1420.0,,0.0,0.0,0.0,1.0,0.0
+25,Which Apollo astronauts after Apollo 17 went on to participate in additional crewed missions to the moon?,,The retrieved documents were not sufficiently relevant to answer this question.,200,A17_PressKit.pdf,7.0,"Apollo 17 backup crewmen are US Navy Captain John W. Young, 
+commander; USAF Lieutenant Colonel Stuart A. Roosa, command 
+module pilot; and USAF Colonel Charles M. Duke. All three have 
+prior spaceflight experience: Young on Gemini 3 and 10, and 
+Apollo 10 and 16; Roosa on Apollo 14; and Duke on Apo",A17_PressKit.pdf,17.0,"Cernan and Schmitt will conduct three seven-hour EVAs. 
+Apollo 17 will spend an additional two days in lunar 
+orbit after the landing crew has returned from the surface. 
+The period will be spent in conducting orbital science ex- 
+periments and expanding the fund of high-resolution photo- 
+graphy of",Apollo11_TheMoonLanding_Smithsonian.html,,"What Next?
+
+
+
+
+Apollo 11 was one of 15 Apollo missions that took place in the late 1960s and early 1970s. Learn more about the missions that paved the way for the Moon landing, and the missions where Americans returned to the Moon after. 
+
+Learn More About the Apollo Missions
+
+
+
+
+
+
+
+
+
+
+
+
+The People
+",1236.0,,1.0,1.0,0.0,1.0,0.6666666666666666
+26,"Which Apollo missions had trajectories that were calculated by Katherine Johnson, the main character in the film Hidden Figures (2016)?",,The retrieved documents were not sufficiently relevant to answer this question.,200,Apollo11_TheMoonLanding_Smithsonian.html,,"On the Ground
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        Who is Houston?
+
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        CapCom and Ground Crew
+
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        Eugene Kranz
+
+          
+
+
+
+
+
+
+Flight Director
+
+
+
+
+
+
+
+
+
+
+
+
+                        Poppy Northc",A15_PressKit.pdf,155.0,"-152- 
+PROGRAM MANAGEMENT 
+The Apollo Program is the responsibility of the Office 
+of Manned Space Flight (OMSF), National Aeronautics and 
+Space Administration, Washington, D.C. Dale D. Myers is 
+Associate Administrator for Manned Space Flight. 
+NASA Manned spacecraft Center (SC) , Houston, is 
+res",A11_PressKit.pdf,195.0,"APOLLO PROGRAM MANAGEMENT 
+The Apollo Program, the United States effort to land 
+men on the Moon and return them safely to Earth before 1970, 
+is the responsibility of the Office of Manned Space Flight 
+(OMSF), National Aeronautics and Space Administration, Wash- 
+ington, D.C. Dr. George E. Mueller ",1418.0,,0.0,0.0,0.0,1.0,0.0
+27,Which Apollo mission collected the rock sample described in the Mars document?,,"The rock sample described in the Mars document was collected during the Apollo 14 mission. This is indicated by the reference to the Fra Mauro site samples being collected during EVA 1 of Apollo 14, as mentioned in the retrieved document.",200,A14_PressKit.pdf,38.0,"-37- 
+One large rock, several smaller fragments and fine- 
+grained material typical of the Fra Mauro site will be collected 
+during EVA 1 to insure the return of samples should the second 
+EVA be cancelled for some reason. The selected samples will be 
+stowed in Sample Return Container No. 1 and tak",A11_PressKit.pdf,13.0,"APOLLO 11 - Lunar Surface Activities 
+Commander On Moon 
+Documented Sample Collection 
+Contingency Sample 
+Sample Collecting 
+I 
+P 
+0 
+I",A15_PressKit.pdf,61.0,"tion 
+The third objective of the mission is to study and sample 
+the reasonably flat mare material of Palus Putredinis on which 
+the LM will land. This mare material is dark and preliminary 
+studies of crater distrlbution indicate that this mare surface 
+is younger than that visited on Apollo 11, an",3128.0,,1.0,0.0,0.0,4.0,0.3333333333333333
+28,Which Apollo astronaut conducted the ocean experiment described in the ocean-science document?,,The retrieved documents were not sufficiently relevant to answer this question.,200,A07_PressKit.pdf,94.0,". 
+-73- 
+Sea Habitability Tests 
+Apollo command module post-landing systems underwent 
+an extensive series of tests last spring in an indoor 
+tank at the Manned Spacecraft Center and in a 48-hour 
+manned test in the Gulf of Mexico south of Galveston.. 
+similar to Apollo 7 in weight, center-of-gravit",A11_PressKit.pdf,14.0,"e 
+APOLLO 11 - Lunar Surface Activ 
+- 
+P 
+Experiment Placements 
+__. . 
+TV Camera - 
+Seismometer 
+ties 
+\ 
+Bulk Sample Collection",A15_PressKit.pdf,5.0,"5/ 
+c 
+-3- 
+Additionally, significant scientific data on the Earth- 
+Sun-Moon system and on the Moon itself will be gathered by 
+a series of lunar orbital experiments carried aboard the 
+Apollo comand/service modules. Most of the orbital science 
+tasks will be accomplished by Command Module Pilot Al",1272.0,,0.0,0.0,0.0,1.0,0.0
+29,"According to the Apollo mission records, what was the measured result of the Mars experiment described in the Mars document?",,The retrieved documents were not sufficiently relevant to answer this question.,200,A16_PressKit.pdf,45.0,"- 42 - 
+SCIENTIF C - ESULTS OF APOLLO 11, 12, 14 and 15 MISSIONS 
+The Apollo 14 and Apollo 15 missions have clearly 
+demonstrated that the major scientific returns from the 
+Apollo program are to be expected from the later Apollo 
+missions. The scientific results from tne Apollo 15 
+mission have adv",A16_PressKit.pdf,17.0,"COMPARISON OF APOLLO MISSIONS 
+PAY LOAD 
+DELIVERED TO 
+LUNAR SURFACE 
+KG (LBS) 
+EVA 
+DURAT I ON 
+(HR:MIN) 
+SURFACE DISTANCE 
+TRAVERSED 
+(KM) 
+SAMPLES 
+RETURNED 
+KG (LBS) 
+APOLLO 11 
+APOLLO 12 
+APOLLO 14 
+APOLLO 15 
+APOLLO 16 
+(PLANNED) 
+104 (225) 
+166 (365) 
+209 (460) 
+550 (1210) 
+558 (1228) 
+2:24 
+",A14_PressKit.pdf,42.0,"-41- 
+The experiments include an S-band Transponder Test to 
+determine variations in lunar gravity; a Bistatic Radar 
+Experiment to determine electromagnetic reflective properties 
+of the lunar surface; an Apollo Window Meteoroid Test to 
+determine the effect of space particles on surfaces; and a 
+G",1403.0,,0.0,0.0,1.0,1.0,0.3333333333333333
+30,"Which Apollo mission used the equipment described in the unrelated distractor document, and what did that equipment discover?",,The retrieved documents were not sufficiently relevant to answer this question.,200,A11_PressKit.pdf,14.0,"e 
+APOLLO 11 - Lunar Surface Activ 
+- 
+P 
+Experiment Placements 
+__. . 
+TV Camera - 
+Seismometer 
+ties 
+\ 
+Bulk Sample Collection",A17_PressKit.pdf,90.0,"-55- 
+This is the objective of the so called ""Long Term Surface 
+Exposure Experiment"", where existing flight hardware will either 
+be used as is or deployed in a specific fashion by the Apollo 
+17 crew in the hope that these materials will be retrieved at 
+some undetermined future time, i.e., in a f",A16_PressKit.pdf,101.0,"ment was flown on Apollos 14 and 15. 
+Lunar bistatic radar experiments were also performed 
+using the telemetry beacons from the unmanned Lunar Orbiter I 
+in 1966 and from Explorer 35 in 1967. Taylor Howard, Stanford 
+University, is the principal investigator. 
+Apollo Window Meteoroid: This is a pas",1164.0,,0.0,1.0,1.0,1.0,0.6666666666666666
